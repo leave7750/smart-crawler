@@ -1,0 +1,37 @@
+# 网络请求
+requests>=2.28.0
+aiohttp>=3.8.0
+
+# HTML解析
+beautifulsoup4>=4.11.0
+lxml>=4.9.0
+
+# 动态渲染
+selenium>=4.8.0
+playwright>=1.30.0
+
+# 数据存储
+pymongo>=4.3.0
+sqlalchemy>=2.0.0
+
+# 异步处理
+asyncio>=3.9.0
+
+# 工具库
+fake-useragent>=1.1.0
+python-dotenv>=0.19.0
+
+# 监控和日志
+structlog>=22.0.0
+
+# 配置管理
+pyyaml>=6.0
+
+# URL处理
+urllib3>=1.26.0
+
+# 数据验证
+pydantic>=1.10.0
+
+# 并发控制
+asyncio-throttle>=1.0.0

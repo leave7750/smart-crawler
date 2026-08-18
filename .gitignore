@@ -1,0 +1,38 @@
+# 前端node依赖
+web-frontend/node_modules/
+web-frontend/dist/
+
+# Python缓存
+__pycache__/
+*.py[cod]
+*.pyc
+*$py.class
+
+# 虚拟环境
+venv/
+env/
+*.venv/
+
+# 密钥
+.env
+*.secret
+
+# 爬虫数据、日志（你的项目里这两个文件夹）
+data/
+logs/
+*.csv
+*.json
+*.xlsx
+
+# IDE配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Windows文件
+Thumbs.db
+.DS_Store
+
+# 日志文件
+*.log
